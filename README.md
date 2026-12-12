@@ -221,6 +221,25 @@ mousetap:start()
 4. App Settings > Activate License (check email for key)
 
 
+1. Download and install
+2. Enable permissions
+3. Open app:
+    - Keyboard Shortcuts:
+        - Disable All
+        - Maximize: `^0`
+        - Last Third: `^3`
+    - Custom:
+        - Create Custom (1):
+            - Name: `1`
+            - Keyboard shortcut: `^1`
+            - Position: Custom Origin
+            - x: 0, y: 0, W: 1321, H: 1320
+        - Create Custom (2):
+            - Name: `2`
+            - Keyboard shortcut: `^2`
+            - Position: Custom Origin
+            - x: 1322, y: 0, W: 1878, H: 1320
+4. App Settings > Activate License (check email for key)
 
 
 # Karabiner Elements #
