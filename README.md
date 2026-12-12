@@ -753,7 +753,7 @@ export PROMPT='$(final_prompt)'
 1. Download and install Raycast
   - Set Raycast keymap to: cmd+space
   - Change spotlight keymap to: alt+space: 
-      System Settings > Keyboard > Keyboard Shortcuts > uncheck Spotlight
+      System Settings > Keyboard > Keyboard Shortcuts > Spotlight
 
 
 
