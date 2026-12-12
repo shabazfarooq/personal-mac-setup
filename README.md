@@ -85,14 +85,17 @@ Deprecated:
 - "Minimize windows into applicaiton icon"
 - "Automatically hide and show the Dock"
 - uncheck "Show suggested and recent applicaitons in Dock"
-- "Show Desktop" > "Only in Stage Manager on Click"
+- "Click wallpaper to show desktop" > "Only in Stage Manger"
 - "Show Widgets" > uncheck "On Desktop"
 - "Default web browser": Chrome
+- Click the "Hot Corners" button, and disable all
 
 ##### Keyboard >
 - "Key Repeat Rate": Fast
 - "Delay Unil Repeat": Short - 1 click
 - Text Input > Edit > disable "Add period with double-spaces"
+- "Keyboard Shortcuts..." button:
+  - Spotlight > unselect "Show Finder search window"
 
 ##### Mouse >
 - "Tracking speed": adjust to preference
