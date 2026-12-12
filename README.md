@@ -217,6 +217,7 @@ mousetap:start()
       - Keyboard shortcut: ^2
       - Position: Custom Origin
       - x: 1322, y: 0, W: 1878, H: 1320
+4. App Settings > Activate License (check email for key)
 
 
 
