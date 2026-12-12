@@ -164,7 +164,7 @@ local scrollmult = 4
 
 -- The were all events logged, when using `{"all"}`
 mousetap = hs.eventtap.new({0,3,5,14,25,26,27}, function(e)
-  oldmousepos = hs.mouse.getAbsolutePosition()
+  oldmousepos = hs.mouse.absolutePosition()
   local mods = hs.eventtap.checkKeyboardModifiers()
   local pressedMouseButton = e:getProperty(hs.eventtap.event.properties['mouseEventButtonNumber'])
   -- If OSX button 4 is pressed, allow scrolling
@@ -177,7 +177,7 @@ mousetap = hs.eventtap.new({0,3,5,14,25,26,27}, function(e)
     scroll:post()
 
     -- put the mouse back
-    hs.mouse.setAbsolutePosition(oldmousepos)
+    hs.mouse.absolutePosition(oldmousepos)
 
     return true, {scroll}
   else
