@@ -5,6 +5,7 @@
 - [System Preferences](#System-Preferences)
 - [Setup Finder](#Setup-Finder)
 - [Hammerspoon](#Hammerspoon)
+- [Rectangle Pro](#Rectangle-Pro)
 - [Karabiner Elements](#Karabiner-Elements)
 - [Homebrew](#Homebrew)
 - [Iterm2](#Iterm2)
@@ -197,7 +198,25 @@ mousetap:start()
 
 
 
-
+# Rectangle Pro #
+1. Download and install
+2. Enable permissions
+3. Open app:
+  - Keyboard Shortcuts:
+    - Disable All
+    - Maximize: ^0
+    - Last Third: ^3
+  - Custom:
+    1.
+      - Name: 1
+      - Keyboard shortcut: ^1
+      - Position: Custom Origin
+      - x: 0, y: 0, W: 1321, H: 1320
+    2.
+      - Name: 2
+      - Keyboard shortcut: ^2
+      - Position: Custom Origin
+      - x: 1322, y: 0, W: 1878, H: 1320
 
 
 
@@ -749,16 +768,7 @@ App Store > (Bottom Left) click Shabaz Farooq >
  	- check: Play sounds
 	- check: Use colored CapsLock status icon
 	- check: reverse colors
-2. Magnet
-	- Open app and enable permissions
- 	- Menu Icon > Settings:
- 	- check: Synchronize settings via iCloud
-  	- check: Add Mgnet to login items
-   	- Commands >
-   	- Left: ^2
-   	- Right: ^3
-   	- Maximize: ^1
-3. BorderMe
+2. BorderMe
 	- Open app
 	- Menu Icon > 
 		- check: Start automatically at login
@@ -766,16 +776,16 @@ App Store > (Bottom Left) click Shabaz Farooq >
 		- Thickness: 2
 		- Corder Radius: 15.0
 		- Animation speed: 0
-4. Hidden Bar
+3. Hidden Bar
 	- Open app
 	- General > 
 		- check: Start Hidden Bar when i log in
 		- uncheck: Show preferences on launch
-5. Xcode
-6. Apple Developer
-7. Numbers
-8. Pages
-9. Keynote
+4. Xcode
+5. Apple Developer
+6. Numbers
+7. Pages
+8. Keynote
 
 # MonitorControl #
 1. Install [MonitorControl](https://github.com/MonitorControl/MonitorControl/releases)
@@ -1044,10 +1054,16 @@ SwitchAudioSource -t output -s "MacBook Pro Speakers" && SwitchAudioSource -t in
 
 
 
-
-
-
-
+# App Store Apps #
+2. Magnet
+	- Open app and enable permissions
+ 	- Menu Icon > Settings:
+ 	- check: Synchronize settings via iCloud
+  	- check: Add Mgnet to login items
+   	- Commands >
+   	- Left: ^2
+   	- Right: ^3
+   	- Maximize: ^1
 
 # Setup Binary Folder #
 ```
