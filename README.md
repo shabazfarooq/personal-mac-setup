@@ -198,14 +198,15 @@ mousetap:start()
 
 
 
+
 # Rectangle Pro #
 1. Download and install
 2. Enable permissions
 3. Open app:
-  - Keyboard Shortcuts:
-    - Disable All
-    - Maximize: ^0
-    - Last Third: ^3
+	- Keyboard Shortcuts:
+		- Disable All
+		- Maximize: ^0
+		- Last Third: ^3
   - Custom:
     1.
       - Name: 1
