@@ -9,7 +9,7 @@
 - [Karabiner Elements](#Karabiner-Elements)
 - [Homebrew](#Homebrew)
 - [Iterm2](#Iterm2)
-- [Alfred](#Alfred)
+- [Raycast](#Raycast)
 - [App Store Apps](#AppStoreApps)
 - [MonitorControl](#MonitorControl)
 - [Setup GIT](#Setup-Git)
@@ -749,11 +749,11 @@ export PROMPT='$(final_prompt)'
 
 
 
-# Alfred #
-1. Download and install Alfred
-  - Set alfred keymap to: cmd+space
+# Raycast #
+1. Download and install Raycast
+  - Set Raycast keymap to: cmd+space
   - Change spotlight keymap to: alt+space: 
-      System Settings > Keyboard > Keyboard Shortcuts > Spotlight
+      System Settings > Keyboard > Keyboard Shortcuts > uncheck Spotlight
 
 
 
@@ -1064,6 +1064,12 @@ SwitchAudioSource -t output -s "MacBook Pro Speakers" && SwitchAudioSource -t in
    	- Left: ^2
    	- Right: ^3
    	- Maximize: ^1
+
+# Alfred #
+1. Download and install Alfred
+  - Set alfred keymap to: cmd+space
+  - Change spotlight keymap to: alt+space: 
+      System Settings > Keyboard > Keyboard Shortcuts > Spotlight
 
 # Setup Binary Folder #
 ```
