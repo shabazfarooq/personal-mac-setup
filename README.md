@@ -207,8 +207,8 @@ mousetap:start()
 		- Disable All
 		- Maximize: ^0
 		- Last Third: ^3
-  - Custom:
-    1.
+	- Custom:
+		1.
       - Name: 1
       - Keyboard shortcut: ^1
       - Position: Custom Origin
