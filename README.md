@@ -91,7 +91,7 @@
 
 ##### Keyboard >
 - "Key Repeat Rate": Fast
-- "Delay Unil Repeat": Short - 1 click
+- "Delay Unil Repeat": Short
 - Text Input > Edit > disable "Add period with double-spaces"
 - "Keyboard Shortcuts..." button:
   - Spotlight > unselect "Show Finder search window"
