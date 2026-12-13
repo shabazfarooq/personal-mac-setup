@@ -999,6 +999,22 @@ Text
 
 **Sequence Hotkeys**
 - Toggle left sidebar: cmd+k cmd+j
+- *Note, if the above doesnt work try:* ~/Documents/obsidian-vault/.obsidian/plugins/obsidian-sequence-hotkeys/data.json:
+```
+{
+  "hotkeys": [
+    {
+      "command": "app:toggle-left-sidebar",
+      "chords": [
+        "M-K",
+        "M-J"
+      ]
+    }
+  ]
+}
+```
+
+
 
 
 **File Color**
