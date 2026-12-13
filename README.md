@@ -928,10 +928,6 @@ body {
 
 
 /* Table Styling */
-th, td {
-  padding: 17px !important;
-}
-
 th {  
   color: var(--green2) !important;
   background-color: #00000033 !important;
@@ -941,7 +937,6 @@ tr:nth-child(even) {
   background-color: Lightgreen !important;
   background-color: #FFFFFF09 !important;
 }
-
 ```
 
 5. Configure settings:
