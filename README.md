@@ -56,11 +56,17 @@ Deprecated:
 5. [Salesforce Toolkit](https://chromewebstore.google.com/detail/salesforce-toolkit/konbmllgicfccombdckckakhnmejjoei)
 6. [Tab to Window/Popup - Keyboard Shortcut](https://chrome.google.com/webstore/detail/tab-to-windowpopup-keyboa/adbkphmimfcaeonicpmamfddbbnphikh/related?hl=en)
 
+##### Tab to Window/Popup chrome extension, options:
+- Keep full screen status (unselect)
+- Resize Original Window (unselect)
+- Focus: New
+- Clone: On top
+
 ##### Following extensions, clear all the shortcuts:
 - Salesforce Inspector Reloaded
 - Salesforce Log Inspector
 
-##### Following exsions, set these shortcuts:
+##### Following extensions, set these shortcuts:
 - <img src="https://github.com/shabazfarooq/personal-mac-setup/blob/master/images/chrome-extensions/sfdc_shortcuts.png" width="60%" />
 - <img src="https://github.com/shabazfarooq/personal-mac-setup/blob/master/images/chrome-extensions/duplicate_tab.png" width="60%" />
 - <img src="https://github.com/shabazfarooq/personal-mac-setup/blob/master/images/chrome-extensions/salesforce_nav.png" width="60%" />
