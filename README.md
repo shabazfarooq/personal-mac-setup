@@ -3,6 +3,7 @@
 
 - [Install Chrome](#Install-Chrome)
 - [System Preferences](#System-Preferences)
+- [G9 Helper](#G9-Helper)
 - [Setup Finder](#Setup-Finder)
 - [Hammerspoon](#Hammerspoon)
 - [Rectangle Pro](#Rectangle-Pro)
@@ -77,10 +78,6 @@
 - "Appearance": Dark
 - "Show scroll bars": Always
 
-##### Display >
-- Advanced > Show resolutions as list
-- LG Monitor: 3008x1269
-
 ##### Desktop & Dock >
 - "Size": small-ish
 - "Magnification": off
@@ -107,6 +104,11 @@
 - To Enable Three Finger Drag: Accessibility > Pointer Control > Trackpad Options... > Enable "User trackpad for dragging" > three finger drag
 
 
+
+
+# G9-Helper #
+1. Downlaod and install
+2. Set Resolution: menu button > Samsung G9 57" > 4800x1350 (1.6x)
 
 
 
@@ -1084,6 +1086,9 @@ SwitchAudioSource -t output -s "MacBook Pro Speakers" && SwitchAudioSource -t in
 ---
 
 
+##### Display >
+- Advanced > Show resolutions as list
+- LG Monitor: 3008x1269
 
 
 # App Store Apps #
