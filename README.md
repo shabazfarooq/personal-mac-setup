@@ -208,19 +208,29 @@ mousetap:start()
 3. Open app:
     - Keyboard Shortcuts:
         - Disable All
-        - Maximize: `^0`
-        - Last Third: `^3`
+        - Maximize: `^1`
+        - Last Third: `^6`
     - Custom:
-        - Create Custom (1):
-            - Name: `1`
-            - Keyboard shortcut: `^1`
+        - Create Custom (Left):
+            - Name: `Left`
+            - Keyboard shortcut: `^4`
             - Position: Custom Origin
             - x: 0, y: 0, W: 1321, H: 1320
-        - Create Custom (2):
-            - Name: `2`
-            - Keyboard shortcut: `^2`
+        - Create Custom (Center):
+            - Name: `Center`
+            - Keyboard shortcut: `^5`
             - Position: Custom Origin
             - x: 1322, y: 0, W: 1878, H: 1320
+        - Create Custom (Top):
+            - Name: `Top`
+            - Keyboard shortcut: `^3`
+            - Position: Custom Origin
+            - x: (blank), y: 0.5, W: (blank), H: 0.5
+        - Create Custom (Bottom):
+            - Name: `Bottom`
+            - Keyboard shortcut: `^2`
+            - Position: Custom Origin
+            - x: (blank), y: 0, W: (blank), H: 0.5
 4. App Settings > Activate License (check email for key)
 
 
