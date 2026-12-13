@@ -22,13 +22,6 @@
 - [Switch Audio Source](#Switch-Audio-Source)
 
 
-Deprecated:
-
-- [Setup Binary Folder](#Setup-Binary-Folder)
-- [SFDC Dev Tools](#SFDC-Dev-Tools)
-- [BetterTouchTool](#BetterTouchTool)
-- [Sublime Text](#Sublime-Text)
-
 
 
 
