@@ -194,6 +194,7 @@ end)
 
 mousetap:start()
 
+
 --------------------------------------------------------------------------------
 -- Mouse1 + Mouse5 = Paste
 -- Mouse5 = Copy
@@ -216,6 +217,28 @@ button5Tap = hs.eventtap.new({types.otherMouseDown, types.otherMouseUp}, functio
   return false
 end)
 button5Tap:start()
+
+
+--------------------------------------------------------------------------------
+-- COPY Notification
+--------------------------------------------------------------------------------
+
+local alertStyle = {
+  strokeWidth = 2,
+  strokeColor = { white = 1, alpha = 0.2 },
+  fillColor   = { hex = "#1E1E2E", alpha = 0.9 },
+  textColor   = { hex = "#A6E3A1", alpha = 1 },
+  textSize    = 27,
+  radius      = 8,
+  padding     = 30
+}
+
+clipboardWatcher = hs.pasteboard.watcher.new(function(contents)
+  if contents then
+    hs.alert.show("Copied!", alertStyle, 0.8)
+  end
+end)
+clipboardWatcher:start()
 ```
 5. Click the taskbar icon and select reload config
 6. Click the taskbar icon and select "Preferences":
