@@ -974,6 +974,8 @@ tr:nth-child(even) {
 - Quick Switcher++: Open in standard mode: cmd+p
 - Move line up: cmd+ctrl+up
 - Move line down: cmd+ctrl+down
+- Table: Add row above: cmd+shift+enter
+- Table: Add row below: cmd+enter
 - Insert markdown link: blank
 - Graph view: Open graph view: blank
 - Delete paragraph: blank
