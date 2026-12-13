@@ -828,12 +828,12 @@ App Store > (Bottom Left) click Shabaz Farooq >
 4. System Settings > Keyboard > Keyboard Shortcuts > Mission Control > (uncheck) "Show Desktop" - F11
 5. Monitor Control Settings > Keyboard >
     - Brightness and Contrast: "Custom keyboard shortcuts"
-      - Decrease: F1
-      - Increase: F2
+      - `Decrease: F1`
+      - `Increase: F2`
     - Volume control (DDC only): "Custom keyboard shortcuts"
-      - Decrease: F11
-      - Increase: F12
-      - Mute: F10
+      - `Decrease: F11`
+      - `Increase: F12`
+      - `Mute:     F10`
 
 # Setup GIT #
 Note: using google authenticator app
