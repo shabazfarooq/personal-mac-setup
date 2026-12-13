@@ -1006,6 +1006,8 @@ add cord:
 Text
 ```
 
+- <img src="https://github.com/shabazfarooq/personal-mac-setup/blob/master/images/obsidian/chord1.png" width="60%" />
+
 **Sequence Hotkeys**
 - Toggle left sidebar: cmd+k cmd+j
 - *Note, if the above doesnt work try:* ~/Documents/obsidian-vault/.obsidian/plugins/obsidian-sequence-hotkeys/data.json:
