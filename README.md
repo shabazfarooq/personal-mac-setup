@@ -11,6 +11,7 @@
 - [Iterm2](#Iterm2)
 - [Raycast](#Raycast)
 - [Shottr](#Shottr)
+- [ZoneShare](#ZoneShare)
 - [App Store Apps](#AppStoreApps)
 - [MonitorControl](#MonitorControl)
 - [Setup GIT](#Setup-Git)
@@ -772,6 +773,12 @@ export PROMPT='$(final_prompt)'
     - Full screenshot: `cmd+shift+3`
     - Area screenshot: `cmd+shift+4`
     - Scrolling screenshot: `cmd+shift+5`
+
+
+
+
+# ZoneShare #
+1. Download and install ZoneShare *Download as .DMG, not from AppStore*
 
 
 
