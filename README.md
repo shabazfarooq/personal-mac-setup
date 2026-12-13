@@ -762,16 +762,16 @@ export PROMPT='$(final_prompt)'
 # Shottr #
 1. Download and install Shottr
 2. Disable apple screenshot shortcuts:
-  - System Settings > Keyboard > Keyboard Shortcuts > Screenshots > uncheck all
+    - System Settings > Keyboard > Keyboard Shortcuts > Screenshots > uncheck all
 3. Settings > General
-  - Screenshots folder: "Screenshots" folder in home dir
-  - Launch at startup
-  - "After Screenshot" (uncheck) Show, (check) Copy, (check) Save
+    - Screenshots folder: "Screenshots" folder in home dir
+    - Launch at startup
+    - "After Screenshot" (uncheck) Show, (check) Copy, (check) Save
 4. Settings > Hotkeys
-  - clear all
-  - Full screenshot: cmd+shift+3
-  - Area screenshot: cmd+shift+4
-  - Scrolling screenshot: cmd+shift+5
+    - clear all
+    - Full screenshot: cmd+shift+3
+    - Area screenshot: cmd+shift+4
+    - Scrolling screenshot: cmd+shift+5
 
 
 
