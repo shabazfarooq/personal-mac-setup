@@ -769,9 +769,9 @@ export PROMPT='$(final_prompt)'
     - "After Screenshot" (uncheck) Show, (check) Copy, (check) Save
 4. Settings > Hotkeys
     - clear all
-    - Full screenshot: cmd+shift+3
-    - Area screenshot: cmd+shift+4
-    - Scrolling screenshot: cmd+shift+5
+    - Full screenshot: `cmd+shift+3`
+    - Area screenshot: `cmd+shift+4`
+    - Scrolling screenshot: `cmd+shift+5`
 
 
 
