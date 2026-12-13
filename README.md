@@ -160,6 +160,10 @@ uncheck:
 3. Click the taskbar icon and select "Preferences", and click "Enable Accessibility"
 4. Click the taskbar icon and select "Open Config", add the following code:
 ```
+--------------------------------------------------------------------------------
+-- Mouse4 + Trackball = Scrolling
+--------------------------------------------------------------------------------
+
 -- HANDLE SCROLLING
 local oldmousepos = {}
 -- positive multiplier (== natural scrolling) makes mouse work like traditional scrollwheel
@@ -186,12 +190,32 @@ mousetap = hs.eventtap.new({0,3,5,14,25,26,27}, function(e)
   else
     return false, {}
   end
-    -- print ("Mouse moved!")
-    -- print (dx)
-    -- print (dy)
 end)
 
 mousetap:start()
+
+--------------------------------------------------------------------------------
+-- Mouse1 + Mouse5 = Paste
+-- Mouse5 = Copy
+--------------------------------------------------------------------------------
+
+local types = hs.eventtap.event.types
+local prop = hs.eventtap.event.properties.mouseEventButtonNumber
+
+button5Tap = hs.eventtap.new({types.otherMouseDown, types.otherMouseUp}, function(e)
+  if e:getProperty(prop) == 4 then
+    if e:getType() == types.otherMouseDown then
+      if hs.eventtap.checkMouseButtons()[1] then
+        hs.eventtap.keyStroke({"cmd"}, "v", 0) -- left button held: paste
+      else
+        hs.eventtap.keyStroke({"cmd"}, "c", 0) -- otherwise: copy
+      end
+    end
+    return true -- swallow the original click
+  end
+  return false
+end)
+button5Tap:start()
 ```
 5. Click the taskbar icon and select reload config
 6. Click the taskbar icon and select "Preferences":
