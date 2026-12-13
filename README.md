@@ -1000,8 +1000,7 @@ add cord:
 ```
 Text
 ```
-
-- <img src="https://github.com/shabazfarooq/personal-mac-setup/blob/master/images/obsidian1/chord01.png" width="60%" />
+<img src="https://github.com/shabazfarooq/personal-mac-setup/blob/master/images/obsidian1/chord01.png" width="60%" />
 
 **Sequence Hotkeys**
 - Toggle left sidebar: cmd+k cmd+j
