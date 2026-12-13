@@ -10,6 +10,7 @@
 - [Homebrew](#Homebrew)
 - [Iterm2](#Iterm2)
 - [Raycast](#Raycast)
+- [Shottr](#Shottr)
 - [App Store Apps](#AppStoreApps)
 - [MonitorControl](#MonitorControl)
 - [Setup GIT](#Setup-Git)
@@ -753,6 +754,26 @@ export PROMPT='$(final_prompt)'
   - Set Raycast keymap to: cmd+space
   - Change spotlight keymap to: alt+space: 
       System Settings > Keyboard > Keyboard Shortcuts > Spotlight
+
+
+
+
+
+# Shottr #
+1. Download and install Shottr
+2. Disable apple screenshot shortcuts:
+  - System Settings > Keyboard > Keyboard Shortcuts > Screenshots > uncheck all
+3. Settings > General
+  - Screenshots folder: "Screenshots" folder in home dir
+  - Launch at startup
+  - "After Screenshot" (uncheck) Show, (check) Copy, (check) Save
+4. Settings > Hotkeys
+  - clear all
+  - Full screenshot: cmd+shift+3
+  - Area screenshot: cmd+shift+4
+  - Scrolling screenshot: cmd+shift+5
+
+
 
 
 
