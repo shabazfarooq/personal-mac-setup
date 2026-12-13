@@ -206,27 +206,27 @@ mousetap:start()
 1. Download and install
 2. Enable permissions
 3. Open app:
-    - Keyboard Shortcuts:
+    - Keyboard Shortcuts >
         - Disable All
         - Maximize: `^1`
         - Last Third: `^6`
-    - Custom:
-        - Create Custom (Left):
+    - Custom >
+        - New > New Size/Position:
             - Name: `Left`
             - Keyboard shortcut: `^4`
             - Position: `Custom Origin`
             - `x: 0, y: 0, W: 1321, H: 1320`
-        - Create Custom (Center):
+        - New > New Size/Position:
             - Name: `Center`
             - Keyboard shortcut: `^5`
             - Position: `Custom Origin`
             - `x: 1322, y: 0, W: 1878, H: 1320`
-        - Create Custom (Bottom):
+        - New > New Size/Position:
             - Name: `Bottom`
             - Keyboard shortcut: `^2`
             - Position: `Custom Origin`
             - `x: (blank), y: 0, W: (blank), H: 0.5`
-        - Create Custom (Top):
+        - New > New Size/Position:
             - Name: `Top`
             - Keyboard shortcut: `^3`
             - Position: `Custom Origin`
