@@ -1098,7 +1098,7 @@ Text
 1. Install ChatGPT
 2. Install [noTunes](https://github.com/tombonez/noTunes)
 3. brew install node
-
+4. ColorSlurp
 
 # Switch-Audio-Source #
 1. brew install switchaudio-osx
