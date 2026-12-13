@@ -778,7 +778,12 @@ export PROMPT='$(final_prompt)'
 
 
 # ZoneShare #
-1. Download and install ZoneShare *Download as .DMG, not from AppStore*
+1. Download and install ZoneShare *(Download as .DMG, not from AppStore)*
+2. Enable permissions
+3. select "Preview Window"
+4. select menu icon > "get pro version"
+    - Enter key (you can get this from email or by going to settings > about > license customer portal)
+5. select menu icon > custom > start mirror > adjust to middle window
 
 
 
