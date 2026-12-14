@@ -236,6 +236,7 @@ local alertStyle = {
 clipboardWatcher = hs.pasteboard.watcher.new(function(contents)
   if contents then
     hs.alert.show("Copied!", alertStyle, 0.8)
+    hs.sound.getByName("Glass"):stop():play()
   end
 end)
 clipboardWatcher:start()
